@@ -92,7 +92,7 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 <summary><b>🥇 Hackathons & competitions</b></summary>
 <br/>
 
-- **ETHGlobal** — winner × multiple · San Francisco · Prague · Cannes · Bangkok · Buenos Aires + Virtual
+- **ETHGlobal** — winner × multiple · San Francisco · Prague · Cannes · Buenos Aires + Virtual
 - **WorldBuild Hackathon 1** — winner
 - **HEC Business Game 2025** — winner
 
