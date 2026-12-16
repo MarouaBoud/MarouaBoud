@@ -15,13 +15,13 @@
   <img src="https://img.shields.io/badge/Edge%20City-World%20Fellow-7C5CFC?style=flat-square"/>
   <img src="https://komarev.com/ghpvc/?username=MarouaBoud&color=7c5cfc&style=flat-square&label=profile+views"/>
 </p>
-<p align="center"><strong>Head of AI @ <a href="https://xerberus.io">Xerberus</a></strong> · AI × DeFi risk infrastructure </p>
+<p align="center"><strong>Head of AI @ <a href="https://xerberus.io">Xerberus</a></strong> · AI × DeFi risk infrastructure · Independent research in agent reliability </p>
 </div>
 
 
 ---
 
-## ⚡ Currently shipping
+## Currently shipping
 
 <div align="center">
 
@@ -69,7 +69,7 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 </table>
 
 <details open>
-<summary><b>🧰 Agent-reliability stack — seven tools under Swarm Proof</b></summary>
+<summary><b>Agent-reliability stack — seven tools under Swarm Proof</b></summary>
 <br/>
 
 | Tool | What it does |
@@ -86,10 +86,10 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 
 ---
 
-## 🏆 Proof of work
+## Proof of work
 
 <details open>
-<summary><b>🥇 Hackathons & competitions</b></summary>
+<summary><b>Hackathons & competitions</b></summary>
 <br/>
 
 - **ETHGlobal** — winner × multiple · San Francisco · Prague · Cannes · Buenos Aires + Virtual
@@ -99,7 +99,7 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 </details>
 
 <details open>
-<summary><b>⚙️ Production AI systems</b></summary>
+<summary><b>Production AI systems</b></summary>
 <br/>
 
 **Xerberus** — DeFi risk rating · live in prod
@@ -115,7 +115,7 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 </details>
 
 <details>
-<summary><b>🗄️ Production data engineering</b></summary>
+<summary><b>Production data engineering</b></summary>
 <br/>
 
 **LCL Bank** — regulated fintech · Data Engineer
@@ -127,7 +127,7 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 
 ---
 
-## 🧠 Stack
+## Stack
 
 <div align="center">
 
@@ -186,10 +186,30 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 
 ---
 
-## 📌 Selected projects
+## Selected projects
 
 <details open>
-<summary><b>🔬 FinVerifyAI — AI-powered financial misinformation detection</b></summary>
+<summary><b>Robin — Accel × Aiven Data-Centric Agents Hackathon</b></summary>
+<br/>
+
+Robin helps small businesses prepare insurance claims. I built the logic that matches claimed losses to policy coverage and tracks the insurer’s position. I also compared the agent with a simple baseline and a model-only approach.
+
+[Project](https://github.com/AccelHackathon/Robin) · [Claims logic](https://github.com/AccelHackathon/Robin/pull/3) · [Benchmark results](https://github.com/AccelHackathon/Robin/pull/9)
+
+</details>
+
+<details open>
+<summary><b>BREACH — Mistral AI legal hackathon</b></summary>
+<br/>
+
+BREACH helps lawyers trace possible conflicts of interest across case files to the passages that support them. I documented the architecture and offline test workflow for the earlier CASEBREAK codebase.
+
+[Project](https://github.com/Tooom123/Mistral_Law_Hackathon) · [My contribution](https://github.com/Tooom123/Mistral_Law_Hackathon/pull/1)
+
+</details>
+
+<details open>
+<summary><b>FinVerifyAI — AI-powered financial misinformation detection</b></summary>
 <br/>
 
 Real-time trust layer for social media financial content. Six-stage Marathon Agent pipeline (Perception → Extraction → Reasoning → Grounding → Synthesis → Verification) with transparent reasoning traces. Verified against SEC, FINRA, IRS, FTC. Creator credibility scoring, coordinated pattern detection, live stream monitoring.
@@ -202,7 +222,7 @@ Real-time trust layer for social media financial content. Six-stage Marathon Age
 </details>
 
 <details>
-<summary><b>✅ Aphasia — Verified reviews protocol on Hedera (ETHGlobal)</b></summary>
+<summary><b>Aphasia — Verified reviews protocol on Hedera (ETHGlobal)</b></summary>
 <br/>
 
 Web3 trust layer for verified product reviews. Three-tier verification system (email → social → biometric via Self Protocol). Merkle tree batching achieves 99% cost reduction on-chain. Immutable review ordering via Hedera Consensus Service, decentralized content on IPFS.
@@ -216,7 +236,7 @@ Web3 trust layer for verified product reviews. Three-tier verification system (e
 </details>
 
 <details>
-<summary><b>📈 Beavii v2 — AI-powered multi-chain ETF manager on Flow</b></summary>
+<summary><b>Beavii v2 — AI-powered multi-chain ETF manager on Flow</b></summary>
 <br/>
 
 Decentralized ETF creation and management on Flow EVM. AI autonomous agent powered by Gemini handles portfolio rebalancing, cross-chain bridging, and market analysis. Cross-chain swaps via 1inch Fusion+. Smart contract suite deployed on Flow EVM Testnet.
@@ -228,7 +248,7 @@ Decentralized ETF creation and management on Flow EVM. AI autonomous agent power
 </details>
 
 <details>
-<summary><b>🎮 RexDeus — AI agent orchestration inside Unreal Engine 5</b></summary>
+<summary><b>RexDeus — AI agent orchestration inside Unreal Engine 5</b></summary>
 <br/>
 
 MotherAI orchestration layer driving real-time in-game agent decision-making. Custom AI agent with live game state awareness, JS/C++ hybrid architecture, GitHub Actions CI.
@@ -241,7 +261,7 @@ MotherAI orchestration layer driving real-time in-game agent decision-making. Cu
 
 ---
 
-## 🔭 On the frontier
+## On the frontier
 
 ```
 ↳ Agentic AI systems with persistent memory and cross-agent coordination
@@ -252,7 +272,7 @@ MotherAI orchestration layer driving real-time in-game agent decision-making. Cu
 
 ---
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -275,7 +295,7 @@ MotherAI orchestration layer driving real-time in-game agent decision-making. Cu
 
 ---
 
-## 🔗 Connect
+## Connect
 
 <div align="center">
 
