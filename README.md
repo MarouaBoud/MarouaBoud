@@ -1,8 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=2000&pause=800&color=7C5CFC&center=true&vCenter=true&multiline=true&width=700&height=60&lines=head+of+ai+%40+xerberus+%E2%80%94+ai+%C3%97+defi+risk+infrastructure;production+rag+%C2%B7+agentic+pipelines+%C2%B7+mcp+infrastructure+%C2%B7+multi-agent+systems)](https://github.com/MarouaBoud)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=2000&pause=800&color=7C5CFC&center=true&vCenter=true&multiline=true&width=700&height=84&lines=head+of+ai+%40+xerberus+%C2%B7+agent+reliability+research;data+engineering+%C2%B7+machine+learning+%C2%B7+RAG;agent+systems+%C2%B7+MCP+infrastructure+%C2%B7+developer+tools)](https://github.com/MarouaBoud)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C5CFC,100:00e5a0&height=200&section=header&text=Maroua%20Boud&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20build%20intelligence%20infrastructure%20for%20the%20onchain%20world&descAlignY=58&descSize=15&descColor=c4b5fd" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C5CFC,100:00e5a0&height=200&section=header&text=Maroua%20Boud&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Applied%20AI%20%26amp%3B%20Agentic%20Systems&descAlignY=58&descSize=15&descColor=c4b5fd" width="100%"/>
 
 
 <p>
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Edge%20City-World%20Fellow-7C5CFC?style=flat-square"/>
   <img src="https://komarev.com/ghpvc/?username=MarouaBoud&color=7c5cfc&style=flat-square&label=profile+views"/>
 </p>
-<p align="center"><strong>Head of AI @ <a href="https://xerberus.io">Xerberus</a></strong> · AI × DeFi risk infrastructure · Independent research in agent reliability </p>
+<p align="center">Leading AI engineering at <a href="https://xerberus.io">Xerberus</a>, from the design of the risk data API for agents to its rollout with hedge fund clients. Earlier work spans solar forecasting for mobile power systems and data pipelines for bank compliance.</p>
 </div>
 
 
@@ -25,7 +25,7 @@
 
 <div align="center">
 
-**[Swarm Proof](https://github.com/swarmproof)** · trust infrastructure for the agent economy
+**[Swarm Proof](https://github.com/swarmproof)** · Open-source research and tools for agent reliability
 
 [![Org](https://img.shields.io/badge/Org-swarmproof-7C5CFC?style=flat-square&logo=github)](https://github.com/swarmproof)
 [![Focus](https://img.shields.io/badge/Focus-agent%20reliability-00e5a0?style=flat-square)](https://github.com/swarmproof)
@@ -37,50 +37,46 @@
 <tr>
 <td width="33%" valign="top">
 
-**[CAIRN Protocol](https://github.com/swarmproof/cairn-protocol)**
-> Standardized checkpoint & recovery for AI agents.
+**[Agent Postmortems · Swarm Proof](https://github.com/swarmproof/agent-postmortems)**
 
-Six-state machine · three-class failure taxonomy · ERC proposal. Live on Base Sepolia with 408 tests, SDK, CLI and subgraph.
+What went wrong, which safeguard failed, and how to test for it in another agent.
 
-`Solidity` `Base Sepolia` `ERC` `SDK + CLI`
-
-</td>
-<td width="33%" valign="top">
-
-**[FinVerifyAI](https://github.com/MarouaBoud/finverify)**
-> AI-powered financial misinformation detection.
-
-Six-stage Marathon Agent pipeline with transparent reasoning traces. Verified against SEC, FINRA, IRS, FTC. Creator credibility scoring + live stream monitoring.
-
-`TypeScript` `Next.js 15` `Gemini` `tRPC`
+<sub>Python · Incident analysis</sub>
 
 </td>
 <td width="33%" valign="top">
 
-**[eXpress402 / Sentifi](https://github.com/vhspace/eXpress402)**
-> Paid MCP server infra for AI agents.
+**[Robin](https://github.com/AccelHackathon/Robin)**
 
-Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo autonomous trading agent on x402 v2.
+A claims agent that picks up where it left off when a new invoice arrives or an insurer replies.
 
-`MCP` `x402 v2` `Yellow Network` `Circle`
+<sub>LangGraph · PostgreSQL</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**[exactly-once · Swarm Proof](https://github.com/swarmproof/exactly-once)**
+
+A payment request times out. On retry, the agent can reuse the recorded result instead of charging twice.
+
+<sub>Idempotency · Tool calls</sub>
 
 </td>
 </tr>
 </table>
 
 <details open>
-<summary><b>Agent-reliability stack — seven tools under Swarm Proof</b></summary>
-<br/>
+<summary><b>Agent reliability tools & resources</b></summary>
 
 | Tool | What it does |
 |---|---|
+| **[agent-postmortems](https://github.com/swarmproof/agent-postmortems)** | Trace real failures back to the decision that went wrong. Selected cases include a test you can run. |
+| **[exactly-once](https://github.com/swarmproof/exactly-once)** | Let an agent retry a tool call without repeating a completed action. |
+| **[costbomb](https://github.com/swarmproof/costbomb)** | Find the inputs that send a run over budget and catch cost regressions in CI. |
 | **[stampede](https://github.com/swarmproof/stampede)** | Wind tunnel for the agent economy — simulate a herd of realistic agents before the real ones arrive |
 | **[mockworld](https://github.com/swarmproof/mockworld)** | A synthetic internet for agents — fake Stripe, Gmail, exchange as instant MCP servers |
 | **[mcp-probe](https://github.com/swarmproof/mcp-probe)** | CI quality suite for MCP servers — lint, contract-test, benchmark, load-test |
-| **[costbomb](https://github.com/swarmproof/costbomb)** | Denial-of-wallet fuzzing — find the inputs that make your agent spend $500 |
-| **[exactly-once](https://github.com/swarmproof/exactly-once)** | Idempotency middleware — payments, emails and onchain txs fire once |
-| **[agent-postmortems](https://github.com/swarmproof/agent-postmortems)** | Structured incident database + post-mortem standard for agent failures |
-| **[awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability)** | The curated map of the agent-reliability field |
+| **[awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability)** | Find papers, tools and incident reports for the failure mode you’re investigating. |
 
 </details>
 
@@ -89,39 +85,51 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 ## Proof of work
 
 <details open>
+<summary><b>Production AI infrastructure · Xerberus</b></summary>
+<br/>
+
+Head of AI · Xerberus
+
+Leading AI engineering at an early-stage DeFi risk startup. Responsible for the technical roadmap and day-to-day operation of the MCP server used by developers and hedge fund clients.
+
+- Designed the agentic systems architecture and implemented both the MCP server and client.
+- Built the RAG pipeline over risk data and methodology documents with ChromaDB and a BGE reranker on Cloud Run.
+- Designed access controls and per-call metering. Added regression tests to catch changes in answer quality before release.
+- Built the developer portal and worked directly with customers on integrations. Used feedback from those integrations to prioritise releases.
+
+</details>
+
+<details open>
+<summary><b>Machine learning & deployment · Stealth Power</b></summary>
+<br/>
+
+**Stealth Power · ML Engineer · Mobile energy systems**
+
+- Worked on site with operators in Austin. Trained, deployed and monitored a multi-output deep learning model to forecast solar generation and power consumption, serving forecasts through a REST API and SDK.
+- Built personalised client alerts with scheduled jobs, SQL functions and REST APIs.
+- Developed a mobile power systems simulator, monitoring dashboards and a RAG assistant for querying solar data.
+
+</details>
+
+<details>
+<summary><b>Data engineering & governance · LCL Bank</b></summary>
+<br/>
+
+**Data Engineer · LCL Bank · Data Management Office**
+
+- Worked with business, risk and compliance teams to define data quality indicators and compliance KPIs.
+- Built pipelines to automate access-rights reviews and prepare data for regulatory reporting and internal audits.
+- Migrated legacy SAS workflows to modern Dataiku pipelines.
+
+</details>
+
+<details>
 <summary><b>Hackathons & competitions</b></summary>
 <br/>
 
 - **ETHGlobal** — winner × multiple · San Francisco · Prague · Cannes · Buenos Aires + Virtual
 - **WorldBuild Hackathon 1** — winner
 - **HEC Business Game 2025** — winner
-
-</details>
-
-<details open>
-<summary><b>Production AI systems</b></summary>
-<br/>
-
-**Xerberus** — DeFi risk rating · live in prod
-- Production RAG: ChromaDB on GCP Cloud Run · BGE cross-encoder reranking
-- MCP Server/Client implementation
-- Agentic systems architecture
-
-**Stealth Power** — solar energy AI · ML & Data Engineer
-- Multi-output deep learning model for energy production forecasting
-- Deployed ML pipeline as REST API with SDK for production integration
-- AI agents + RAG on solar data enabling natural language queries
-
-</details>
-
-<details>
-<summary><b>Production data engineering</b></summary>
-<br/>
-
-**LCL Bank** — regulated fintech · Data Engineer
-- Automated data access review workflows (Dataiku · SAS · Teradata)
-- Compliance, risk & audit data pipelines for regulatory reporting
-- Migrated legacy SAS workflows to modern Dataiku pipelines
 
 </details>
 
@@ -139,15 +147,31 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 ![MCP](https://img.shields.io/badge/MCP-7C5CFC?style=flat-square&logoColor=white)
 ![LiteLLM](https://img.shields.io/badge/LiteLLM-00e5a0?style=flat-square&logoColor=black)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square&logoColor=white)
 
-### ML · Data Engineering
+### Machine learning · MLOps
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=flat-square&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![SageMaker](https://img.shields.io/badge/SageMaker-45405A?style=flat-square)
+
+### Data engineering · Governance
+![SQL](https://img.shields.io/badge/SQL-45405A?style=flat-square)
+![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=flat-square&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS-45405A?style=flat-square)
+![Teradata](https://img.shields.io/badge/Teradata-45405A?style=flat-square)
+
+### Infrastructure · Backend · Cloud
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 ### Web3 · DeFi · Blockchain
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
@@ -155,16 +179,6 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 ![Hedera](https://img.shields.io/badge/Hedera-222222?style=flat-square&logo=hedera&logoColor=white)
 ![Flow](https://img.shields.io/badge/Flow-00EF8B?style=flat-square&logoColor=black)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-### Infra · Cloud
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square&logoColor=white)
 
 </div>
 
@@ -192,9 +206,9 @@ Dual payment rails: Yellow Network + Arc & Circle Gateway. Sentifi is the demo a
 <summary><b>Robin — Accel × Aiven Data-Centric Agents Hackathon</b></summary>
 <br/>
 
-Robin helps small businesses prepare insurance claims. I built the logic that matches claimed losses to policy coverage and tracks the insurer’s position. I also compared the agent with a simple baseline and a model-only approach.
+Robin uses multi-agent orchestration to manage insurance claims for small businesses. Its agents read policies, monitor local risks and match losses to coverage. When an invoice or insurer reply arrives, Robin resumes the claim and tracks what’s accepted, disputed or still missing.
 
-[Project](https://github.com/AccelHackathon/Robin) · [Claims logic](https://github.com/AccelHackathon/Robin/pull/3) · [Benchmark results](https://github.com/AccelHackathon/Robin/pull/9)
+[Project](https://github.com/AccelHackathon/Robin) · [Claims agent](https://github.com/AccelHackathon/Robin/pull/3)
 
 </details>
 
@@ -202,9 +216,32 @@ Robin helps small businesses prepare insurance claims. I built the logic that ma
 <summary><b>BREACH — Mistral AI legal hackathon</b></summary>
 <br/>
 
-BREACH helps lawyers trace possible conflicts of interest across case files to the passages that support them. I documented the architecture and offline test workflow for the earlier CASEBREAK codebase.
+A defence agent flags a possible procedural error, a prosecution agent looks for counterevidence and a third weighs both arguments. Lawyers can trace each argument and potential conflict of interest back to the case file.
 
-[Project](https://github.com/Tooom123/Mistral_Law_Hackathon) · [My contribution](https://github.com/Tooom123/Mistral_Law_Hackathon/pull/1)
+[Project](https://github.com/Tooom123/Mistral_Law_Hackathon) · [Agent deliberation](https://github.com/Tooom123/Mistral_Law_Hackathon/blob/main/casebreak/tribunal/court.py)
+
+</details>
+
+<details open>
+<summary><b>edgeCloud — distributed compute · Edge Esmeralda</b></summary>
+<br/>
+
+Co-built a working community-scale distributed cloud in one week. Developed the MCP server and Hermes integration that allowed AI agents to submit compute jobs across the network.
+
+[Project](https://github.com/eaferstl/edgeCloud) · [Contribution](https://github.com/eaferstl/edgeCloud/pull/6)
+
+</details>
+
+<details>
+<summary><b>CAIRN Protocol</b></summary>
+<br/>
+
+**[CAIRN Protocol](https://github.com/swarmproof/cairn-protocol)**
+> Standardized checkpoint & recovery for AI agents.
+
+Six-state machine · three-class failure taxonomy · ERC proposal. Live on Base Sepolia with 408 tests, SDK, CLI and subgraph.
+
+`Solidity` `Base Sepolia` `ERC` `SDK + CLI`
 
 </details>
 
@@ -218,6 +255,18 @@ Real-time trust layer for social media financial content. Six-stage Marathon Age
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-finverify--indol.vercel.app-7C5CFC?style=flat-square)](https://finverify-indol.vercel.app)
 [![Repo](https://img.shields.io/badge/Repo-MarouaBoud%2Ffinverify-00e5a0?style=flat-square&logo=github)](https://github.com/MarouaBoud/finverify)
+
+</details>
+
+<details>
+<summary><b>eXpress402 / Sentifi — payments for agent tools</b></summary>
+<br/>
+
+Sentifi is a trading agent that demonstrates how an agent can pay to call an MCP tool. I worked on the agent’s integrations with Yellow and LI.FI.
+
+MCP · x402 · Yellow Network · LI.FI
+
+[Project](https://github.com/vhspace/eXpress402) · [Contribution](https://github.com/vhspace/eXpress402/pull/18)
 
 </details>
 
@@ -299,6 +348,7 @@ MotherAI orchestration layer driving real-time in-game agent decision-making. Cu
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/Website-maroua--boudoukha.com-7C5CFC?style=for-the-badge)](https://maroua-boudoukha.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C5CFC?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/maroua-boudoukha)
 [![Email](https://img.shields.io/badge/Email-maroua%40maroua--boudoukha.com-00e5a0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maroua@maroua-boudoukha.com)
 [![GitHub](https://img.shields.io/badge/GitHub-MarouaBoud-181717?style=for-the-badge&logo=github)](https://github.com/MarouaBoud)
